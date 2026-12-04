@@ -10,7 +10,7 @@ This is that story. With math.
 ### Rule 1: The Dolls
 There are 4 dolls. No more. No less.
 1. **Pits** — Energy. The Want.
-2. **Mits** — Mass. The Must. 
+2. **Mits** — Matter. The Must. 
 3. **Klop** — Space. The Live.
 4. **Laram** — Time. The Return.
 
