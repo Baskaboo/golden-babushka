@@ -29,7 +29,6 @@ If your idea cannot say which doll it is, it does not go here.
 
 ---
 
-
 ## The Baskaboo Ecosystem
 
 The central repository is one doorway into a larger network of related projects. Follow the area that interests you:
@@ -51,6 +50,8 @@ The central repository is one doorway into a larger network of related projects.
 | [baskaboo-lab](https://github.com/Baskaboo/baskaboo-lab) | Research and experiments |
 | [baskaboo-mythos](https://github.com/Baskaboo/baskaboo-mythos) | Myth and narrative |
 
-Explore the full [Baskaboo GitHub organization](https://github.com/Baskaboo).
+The book [*Pits, Mits, Klop and Laram*](https://www.amazon.de/dp/618005228X) by Nikos Markopoulos served as the basis for the creation of [Baskaboo GitHub organization](https://github.com/Baskaboo).
 
 ---
+
+### From Methoni with love 🩵
